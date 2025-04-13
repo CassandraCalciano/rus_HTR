@@ -1,2 +1,0 @@
-"experiment_name","steps","train","val","test","restore_model","same_classes","loss"
-"exp1","normalization_params;train;prediction;evaluation","../../data/lines/","../../data/lines/","../../data/lines/",,"True","initial"
