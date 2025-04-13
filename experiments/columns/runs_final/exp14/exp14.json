@@ -1,0 +1,94 @@
+{
+    "batch_size": 1,
+    "bin_size": 20,
+    "classes_colors": [
+        [
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            255,
+            0
+        ],
+        [
+            255,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            255
+        ]
+    ],
+    "classes_names": [
+        "background",
+        "header",
+        "odd column",
+        "even column"
+    ],
+    "data_paths": {
+        "test": {
+            "image": [
+                "/home/aurelius/Dropbox/Work/PhD/Projects/(TSA)Tables_des_Successions_et_Absences/Core/Code/Document_Analysis/line_segmentation/training/tsa_columns_formatted/test/images"
+            ],
+            "json": [
+                "/home/aurelius/Dropbox/Work/PhD/Projects/(TSA)Tables_des_Successions_et_Absences/Core/Code/Document_Analysis/line_segmentation/training/tsa_columns_formatted/test/labels_json"
+            ]
+        },
+        "train": {
+            "image": [
+                "/home/aurelius/Dropbox/Work/PhD/Projects/(TSA)Tables_des_Successions_et_Absences/Core/Code/Document_Analysis/line_segmentation/training/tsa_columns_formatted/train/images"
+            ],
+            "json": [
+                "/home/aurelius/Dropbox/Work/PhD/Projects/(TSA)Tables_des_Successions_et_Absences/Core/Code/Document_Analysis/line_segmentation/training/tsa_columns_formatted/train/labels_json"
+            ],
+            "mask": [
+                "/home/aurelius/Dropbox/Work/PhD/Projects/(TSA)Tables_des_Successions_et_Absences/Core/Code/Document_Analysis/line_segmentation/training/tsa_columns_formatted/train/labels"
+            ]
+        },
+        "val": {
+            "image": [
+                "/home/aurelius/Dropbox/Work/PhD/Projects/(TSA)Tables_des_Successions_et_Absences/Core/Code/Document_Analysis/line_segmentation/training/tsa_columns_formatted/val/images"
+            ],
+            "json": [
+                "/home/aurelius/Dropbox/Work/PhD/Projects/(TSA)Tables_des_Successions_et_Absences/Core/Code/Document_Analysis/line_segmentation/training/tsa_columns_formatted/val/labels_json"
+            ],
+            "mask": [
+                "/home/aurelius/Dropbox/Work/PhD/Projects/(TSA)Tables_des_Successions_et_Absences/Core/Code/Document_Analysis/line_segmentation/training/tsa_columns_formatted/val/labels"
+            ]
+        }
+    },
+    "evaluation_path": "evaluation",
+    "experiment_name": "exp14",
+    "img_size": 768,
+    "learning_rate": 0.001,
+    "log_path": "runs/exp14",
+    "mean": "mean",
+    "min_cc": 1,
+    "mlflow": null,
+    "model_path": "model.pth",
+    "no_of_epochs": 500,
+    "no_of_params": null,
+    "prediction_path": "prediction",
+    "save_image": [
+        "train",
+        "val",
+        "test"
+    ],
+    "std": "std",
+    "steps": [
+        "normalization_params",
+        "train",
+        "prediction",
+        "evaluation"
+    ],
+    "tb_path": "events",
+    "training": {
+        "loss": "initial",
+        "restore_model": null
+    },
+    "use_amp": false
+}
