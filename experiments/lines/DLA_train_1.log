@@ -38,3 +38,44 @@
 2025-04-13 14:38:36,749 - INFO - Starting predicting
 2025-04-13 14:40:07,318 - INFO - Finished predicting in  0: 1:30
 2025-04-13 14:40:07,319 - INFO - Starting evaluation: lines
+2025-04-13 14:40:45,104 - INFO - Finished evaluating in  0: 0:37
+2025-04-13 14:40:45,104 - INFO - Starting evaluation: lines
+train
+text_line
+IoU       =  0.6556
+Precision =  0.803
+Recall    =  0.7876
+F-score   =  0.7905
+AP [IOU=0.50] =  0.556
+AP [IOU=0.75] =  0.1923
+AP [IOU=0.95] =  0.0
+AP [0.5,0.95] =  0.2487
+
+
+2025-04-13 14:40:59,715 - INFO - Finished evaluating in  0: 0:14
+2025-04-13 14:40:59,715 - INFO - Starting evaluation: lines
+val
+text_line
+IoU       =  0.6627
+Precision =  0.8276
+Recall    =  0.7693
+F-score   =  0.7969
+AP [IOU=0.50] =  0.527
+AP [IOU=0.75] =  0.1632
+AP [IOU=0.95] =  0.0
+AP [0.5,0.95] =  0.222
+
+
+2025-04-13 14:41:11,515 - INFO - Finished evaluating in  0: 0:11
+test
+text_line
+IoU       =  0.6419
+Precision =  0.796
+Recall    =  0.7763
+F-score   =  0.7815
+AP [IOU=0.50] =  0.5043
+AP [IOU=0.75] =  0.1375
+AP [IOU=0.95] =  0.0
+AP [0.5,0.95] =  0.2101
+
+
