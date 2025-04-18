@@ -1,0 +1,83 @@
+{
+    "batch_size": 4,
+    "bin_size": 20,
+    "classes_colors": [
+        [
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            255
+        ]
+    ],
+    "classes_names": [
+        "background",
+        "text_line"
+    ],
+    "data_paths": {
+        "test": {
+            "image": [
+                "/Users/Paul_perso/Desktop/GITHUB/rus_HTR/experiments/lines/../../data/lines/test/images"
+            ],
+            "json": [
+                "/Users/Paul_perso/Desktop/GITHUB/rus_HTR/experiments/lines/../../data/lines/test/labels_json"
+            ]
+        },
+        "train": {
+            "image": [
+                "/Users/Paul_perso/Desktop/GITHUB/rus_HTR/experiments/lines/../../data/lines/train/images"
+            ],
+            "json": [
+                "/Users/Paul_perso/Desktop/GITHUB/rus_HTR/experiments/lines/../../data/lines/train/labels_json"
+            ],
+            "mask": [
+                "/Users/Paul_perso/Desktop/GITHUB/rus_HTR/experiments/lines/../../data/lines/train/labels"
+            ]
+        },
+        "val": {
+            "image": [
+                "/Users/Paul_perso/Desktop/GITHUB/rus_HTR/experiments/lines/../../data/lines/val/images"
+            ],
+            "json": [
+                "/Users/Paul_perso/Desktop/GITHUB/rus_HTR/experiments/lines/../../data/lines/val/labels_json"
+            ],
+            "mask": [
+                "/Users/Paul_perso/Desktop/GITHUB/rus_HTR/experiments/lines/../../data/lines/val/labels"
+            ]
+        }
+    },
+    "evaluation_path": "evaluation",
+    "experiment_name": "exp1",
+    "img_size": 768,
+    "learning_rate": 0.003,
+    "log_path": "runs/exp1",
+    "mean": "mean",
+    "min_cc": 1,
+    "mlflow": null,
+    "model_path": "model.pth",
+    "no_of_epochs": 5,
+    "no_of_params": null,
+    "prediction_path": "prediction",
+    "save_image": [
+        "train",
+        "val",
+        "test"
+    ],
+    "std": "std",
+    "steps": [
+        "normalization_params",
+        "train",
+        "prediction",
+        "evaluation"
+    ],
+    "tb_path": "events",
+    "training": {
+        "loss": "initial",
+        "restore_model": null,
+        "same_classes": true
+    },
+    "use_amp": false
+}

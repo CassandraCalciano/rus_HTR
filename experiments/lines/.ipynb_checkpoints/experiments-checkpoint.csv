@@ -1,0 +1,2 @@
+"experiment_name","steps","train","val","test","restore_model","same_classes","loss"
+"exp1","normalization_params;train;prediction;evaluation","/media/aurelius/External/Dropbox/Work/PhD/Teaching/Computer Vision Workshop/Data/handwritten/data/lines/","/media/aurelius/External/Dropbox/Work/PhD/Teaching/Computer Vision Workshop/Data/handwritten/data/lines/","/media/aurelius/External/Dropbox/Work/PhD/Teaching/Computer Vision Workshop/Data/handwritten/data/lines/",,"True","initial"

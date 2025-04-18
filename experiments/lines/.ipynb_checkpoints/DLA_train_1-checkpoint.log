@@ -1,0 +1,8 @@
+2024-04-25 09:45:37,317 - INFO - Saved configuration in /home/aurelius/Documents/handwritten/experiments/lines/runs/exp1/exp1.json
+2024-04-25 09:45:37,822 - INFO - Mean: [228 228 228]
+2024-04-25 09:45:37,822 - INFO -  Std: [71 71 71]
+  0%|          | 0/2 [00:00<?, ?it/s]Loading data:   0%|          | 0/2 [00:00<?, ?it/s]2024-04-25 09:45:41,625 - INFO - train: Found 100 images
+Loading data:  50%|█████     | 1/2 [00:03<00:03,  3.80s/it]2024-04-25 09:45:42,255 - INFO - val: Found 15 images
+Loading data: 100%|██████████| 2/2 [00:04<00:00,  1.94s/it]Loading data: 100%|██████████| 2/2 [00:04<00:00,  2.22s/it]
+2024-04-25 09:45:42,286 - INFO - Running on cuda:0
+2024-04-25 09:45:42,829 - INFO - Starting training
